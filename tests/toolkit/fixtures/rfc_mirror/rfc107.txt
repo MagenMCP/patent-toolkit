@@ -1,0 +1,22 @@
+
+Synthetic Working Group                                      A. Writer
+Request for Comments: 107
+Category: Standards Track                                  March 2003
+
+                  Synthetic Protocol 107
+
+1. Intro
+
+   Year-only date.
+
+
+Writer                  Standards Track                    [Page 1]
+
+RFC 107                 Synthetic Protocol                March 2003
+
+2. More
+
+   Text.
+
+
+Writer                  Standards Track                    [Page 2]

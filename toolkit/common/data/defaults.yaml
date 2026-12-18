@@ -1,0 +1,41 @@
+# toolkit default configuration. Packaged with the wheel (toolkit/common/data/defaults.yaml).
+# Override with ./config/defaults.yaml, ./config/user.yaml, a data_dir argument, or PATROLL_* environment variables.
+
+# Offline mode: ON. Any HTTP client or socket attempt raises OfflineModeError. Set PATROLL_OFFLINE=0
+# (or `offline: false` in ./config/user.yaml) to allow network access.
+offline: true
+
+storage:
+  base_path: "data"   # relative to the working directory; data_dir or PATROLL_STORAGE_BASE_PATH overrides
+  database_path: "data/patroll.db"
+  docs_path: "documents"
+  exports_path: "exports"
+  cache_path: "cache"
+  logs_path: "logs"
+  max_pdf_size_mb: 50
+  max_html_size_mb: 10
+
+database:
+  journal_mode: "WAL"
+  synchronous: "NORMAL"
+  cache_size: -32768  # 32MB
+  busy_timeout: 30000
+
+search:
+  bm25:
+    enabled: true
+    k1: 1.2
+    b: 0.75
+    epsilon: 0.25
+    index_rebuild_batch_size: 1000
+
+library:
+  rfc_mirror_path: null   # e.g. a directory outside the repository; or PATROLL_RFC_MIRROR
+  max_file_mb: 10
+  max_index_mb: 100
+  max_nul_fraction: 0.3   # NUL bytes above this share of a file are not padding: skip
+  batch_size: 500
+  top_k: 50
+  search_enabled: true
+  exclude_after_cutoff: true   # RFCs dated wholly after the contest cutoff are not searched
+  merge_rrf_k: 60              # rank fusion of contest-local and library hits (unvalidated)

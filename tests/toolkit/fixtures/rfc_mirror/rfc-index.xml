@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rfc-index xmlns="http://www.rfc-editor.org/rfc-index">
+  <bcp-entry><doc-id>BCP0001</doc-id><is-also><doc-id>RFC0101</doc-id></is-also></bcp-entry>
+  <rfc-entry>
+    <doc-id>RFC0101</doc-id>
+    <title>Synthetic Gizmo Handshake</title>
+    <author><name>A. Writer</name></author><author><name>B. Coauthor</name></author>
+    <date><month>March</month><year>2003</year></date>
+    <format><file-format>ASCII</file-format></format>
+    <page-count>3</page-count>
+    <obsoletes><doc-id>RFC0050</doc-id></obsoletes>
+    <updated-by><doc-id>RFC0110</doc-id></updated-by>
+    <current-status>PROPOSED STANDARD</current-status>
+    <publication-status>PROPOSED STANDARD</publication-status>
+    <stream>IETF</stream>
+  </rfc-entry>
+  <rfc-entry>
+    <doc-id>RFC0102</doc-id>
+    <title>Synthetic No Page Breaks</title>
+    <author><name>A. Writer</name></author>
+    <date><month>March</month><year>2003</year></date>
+    <format><file-format>ASCII</file-format></format>
+    <page-count>3</page-count>
+    <current-status>PROPOSED STANDARD</current-status>
+    <publication-status>PROPOSED STANDARD</publication-status>
+    <stream>IETF</stream>
+  </rfc-entry>
+  <rfc-entry>
+    <doc-id>RFC0103</doc-id>
+    <title>Synthetic Garbled</title>
+    <author><name>A. Writer</name></author>
+    <date><month>March</month><year>2003</year></date>
+    <format><file-format>ASCII</file-format></format>
+    <page-count>3</page-count>
+    <current-status>PROPOSED STANDARD</current-status>
+    <publication-status>PROPOSED STANDARD</publication-status>
+    <stream>IETF</stream>
+  </rfc-entry>
+  <rfc-entry>
+    <doc-id>RFC0104</doc-id>
+    <title>Synthetic Empty</title>
+    <author><name>A. Writer</name></author>
+    <date><month>March</month><year>2003</year></date>
+    <format><file-format>ASCII</file-format></format>
+    <page-count>3</page-count>
+    <current-status>PROPOSED STANDARD</current-status>
+    <publication-status>PROPOSED STANDARD</publication-status>
+    <stream>IETF</stream>
+  </rfc-entry>
+  <rfc-entry>
+    <doc-id>RFC0105</doc-id>
+    <title>Synthetic Wrong Number</title>
+    <author><name>A. Writer</name></author>
+    <date><month>March</month><year>2003</year></date>
+    <format><file-format>ASCII</file-format></format>
+    <page-count>3</page-count>
+    <current-status>PROPOSED STANDARD</current-status>
+    <publication-status>PROPOSED STANDARD</publication-status>
+    <stream>IETF</stream>
+  </rfc-entry>
+  <rfc-entry>
+    <doc-id>RFC0106</doc-id>
+    <title>Synthetic Missing File</title>
+    <author><name>A. Writer</name></author>
+    <date><month>March</month><year>2003</year></date>
+    <format><file-format>ASCII</file-format></format>
+    <page-count>3</page-count>
+    <current-status>PROPOSED STANDARD</current-status>
+    <publication-status>PROPOSED STANDARD</publication-status>
+    <stream>IETF</stream>
+  </rfc-entry>
+  <rfc-entry>
+    <doc-id>RFC0107</doc-id>
+    <title>Synthetic Year Only</title>
+    <author><name>A. Writer</name></author>
+    <date><year>1999</year></date>
+    <format><file-format>ASCII</file-format></format>
+    <page-count>3</page-count>
+    <current-status>PROPOSED STANDARD</current-status>
+    <publication-status>PROPOSED STANDARD</publication-status>
+    <stream>IETF</stream>
+  </rfc-entry>
+  <rfc-entry>
+    <doc-id>RFC0108</doc-id>
+    <title>Synthetic No Date</title>
+    <author><name>A. Writer</name></author>
+    
+    <format><file-format>ASCII</file-format></format>
+    <page-count>3</page-count>
+    <current-status>PROPOSED STANDARD</current-status>
+    <publication-status>PROPOSED STANDARD</publication-status>
+    <stream>IETF</stream>
+  </rfc-entry>
+  <rfc-not-issued-entry><doc-id>RFC0109</doc-id></rfc-not-issued-entry>
+  <rfc-entry>
+    <doc-id>RFC0110</doc-id>
+    <title>Synthetic Footer Mismatch</title>
+    <author><name>A. Writer</name></author>
+    <date><month>June</month><year>2003</year></date>
+    <format><file-format>ASCII</file-format></format>
+    <page-count>3</page-count>
+    <current-status>PROPOSED STANDARD</current-status>
+    <publication-status>PROPOSED STANDARD</publication-status>
+    <stream>IETF</stream>
+  </rfc-entry>
+  <rfc-entry><doc-id>RFCX</doc-id><title>Broken entry</title></rfc-entry>
+</rfc-index>

@@ -1,0 +1,13 @@
+
+Synthetic Working Group                                      A. Writer
+Request for Comments: 108
+Category: Standards Track                                  March 2003
+
+                  Synthetic Protocol 108
+
+1. Intro
+
+   No date in the index.
+
+
+Writer                  Standards Track                    [Page 1]

@@ -1,0 +1,13 @@
+
+Synthetic Working Group                                      A. Writer
+Request for Comments: 102
+Category: Standards Track                                  March 2003
+
+                  Synthetic Protocol 102
+
+1. Introduction
+
+   A synthetic document with no page breaks.
+
+
+Writer                  Standards Track                    [Page 1]

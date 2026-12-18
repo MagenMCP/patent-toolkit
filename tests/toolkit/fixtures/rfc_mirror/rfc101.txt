@@ -1,0 +1,31 @@
+
+Synthetic Working Group                                      A. Writer
+Request for Comments: 101
+Category: Standards Track                                  March 2003
+
+                  Synthetic Protocol 101
+
+1. Introduction
+
+   This synthetic document describes the gizmo handshake and a widget exchange.
+
+
+Writer                  Standards Track                    [Page 1]
+
+RFC 101                 Synthetic Protocol                March 2003
+
+2. Operation
+
+   The client sends a hello. The server answers with a nonce.
+
+
+Writer                  Standards Track                    [Page 2]
+
+RFC 101                 Synthetic Protocol                March 2003
+
+3. Security Considerations
+
+   Nothing here is real.
+
+
+Writer                  Standards Track                    [Page 3]

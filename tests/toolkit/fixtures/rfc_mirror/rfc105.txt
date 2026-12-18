@@ -1,0 +1,13 @@
+
+Synthetic Working Group                                      A. Writer
+Request for Comments: 999
+Category: Standards Track                                  March 2003
+
+                  Synthetic Protocol 999
+
+1. Intro
+
+   Wrong number inside.
+
+
+Writer                  Standards Track                    [Page 1]

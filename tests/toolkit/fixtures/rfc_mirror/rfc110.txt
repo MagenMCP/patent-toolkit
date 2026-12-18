@@ -1,0 +1,31 @@
+
+Synthetic Working Group                                      A. Writer
+Request for Comments: 110
+Category: Standards Track                                  March 2003
+
+                  Synthetic Protocol 110
+
+1. Intro
+
+   a
+
+
+Writer                  Standards Track                    [Page 1]
+
+RFC 110                 Synthetic Protocol                March 2003
+
+2. Two
+
+   b
+
+
+Writer                  Standards Track                    [Page 3]
+
+RFC 110                 Synthetic Protocol                March 2003
+
+3. Three
+
+   c
+
+
+Writer                  Standards Track                    [Page 2]

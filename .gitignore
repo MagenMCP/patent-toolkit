@@ -1,0 +1,75 @@
+# Environment
+.env
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Distribution
+dist/
+build/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local data
+*.db
+*.sqlite
+
+# Logs
+logs/
+*.log
+
+# Exports (may contain sensitive research)
+exports/
+*.json
+*.csv
+!tests/fixtures/**/*.json
+
+# Cache
+cache/
+__pycache__/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+*.key
+*.pem
+*.crt
+secrets.yaml
+
+# Temporary
+tmp/
+temp/
+*.tmp
+
+# Allow test fixtures
+!tests/fixtures/*.json
+
+# Repo-local data root (databases, caches)
+/data/
+
+# Raw incoming material (not part of the repo)
+incoming/
+
+# Private working material (never committed)
+/contests/
+
+# Local document library mirrors (downloaded by hand, never committed)
+/mirrors/
